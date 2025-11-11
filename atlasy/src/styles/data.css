@@ -1,0 +1,13 @@
+.data-container {
+  min-height: 100vh;
+  background: #f9fafb;
+  padding: 40px;
+}
+.data-placeholder {
+  margin-top: 20px;
+  border: 2px dashed #9ca3af;
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

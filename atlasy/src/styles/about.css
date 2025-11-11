@@ -1,0 +1,9 @@
+.about-container {
+  min-height: 100vh;
+  background: #111827;
+  color: #f9fafb;
+  padding: 40px;
+}
+.about-container h2 {
+  margin-bottom: 20px;
+}
