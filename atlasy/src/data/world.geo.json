@@ -1,0 +1,69 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "ISO_A3": "BRA", "NAME": "Brazil" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-74, -33],
+            [-34, -33],
+            [-34, 5],
+            [-74, 5],
+            [-74, -33]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "ISO_A3": "USA", "NAME": "United States" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-125, 25],
+            [-66, 25],
+            [-66, 49],
+            [-125, 49],
+            [-125, 25]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "ISO_A3": "FRA", "NAME": "France" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [ -5, 42 ],
+            [ 8, 42 ],
+            [ 8, 51 ],
+            [ -5, 51 ],
+            [ -5, 42 ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "ISO_A3": "JPN", "NAME": "Japan" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [129, 31],
+            [146, 31],
+            [146, 46],
+            [129, 46],
+            [129, 31]
+          ]
+        ]
+      }
+    }
+  ]
+}
